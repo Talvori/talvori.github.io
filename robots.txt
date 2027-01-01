@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://talvori.github.io/sitemap.xml

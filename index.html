@@ -1,29 +1,66 @@
-﻿<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Talvori — File manager for Windows | مدیریت فایل ویندوز</title>
-<meta name="description" content="Explore folder sizes, find duplicates and compare files side by side in Talvori for Windows. مدیریت فایل دوپنلی ویندوز">
-<meta property="og:image" content="https://talvori.github.io/assets/cover.png"><meta property="og:title" content="Talvori for Windows • تالوری"><meta name="theme-color" content="#0b2929"><link rel="icon" href="assets/mark.png">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f4f8f2;color:#103531;font:17px/1.6 'Segoe UI',Tahoma,sans-serif}a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer}button{border:0;background:none}a:hover,button:hover{opacity:.78}header{background:radial-gradient(ellipse at 75% 65%,#22655a,transparent 55%),#0b2929;color:#f3fff9;position:relative;isolation:isolate;overflow:hidden}nav,section,footer,.intro{max-width:1160px;margin:auto;padding:24px 32px}nav,footer,.brand,.actions,.links,.tabs{display:flex;align-items:center;gap:22px;flex-wrap:wrap}nav,footer{justify-content:space-between}.brand{gap:9px;font-size:24px;font-weight:700;direction:ltr}.brand img{width:42px}.links{font-size:15px}#lang,.secondary{border:1px solid #ffffff55;border-radius:30px;padding:7px 19px}.intro{text-align:center;padding:65px 24px 30px}.tag{font-size:14px;color:#99e9c7;font-weight:600;letter-spacing:2px}h1,h2,h3,p{margin:0}h1{font-size:clamp(44px,6.4vw,89px);line-height:1.04;letter-spacing:-.065em;margin:20px auto 22px}em{font-style:normal;color:#a2f2cc}.intro p{margin:auto;max-width:650px;font-size:clamp(17px,2vw,21px);color:#c7dcd5}.actions,.tabs{justify-content:center;gap:12px;margin:30px auto 20px}.actions a{padding:14px 24px;border-radius:35px;font-weight:600}.primary{color:#103531;background:#a2f2cc}.sun{position:absolute;bottom:24%;left:8%;width:14vw;aspect-ratio:1;background:#ffcf80;border-radius:50%;box-shadow:0 0 0 26px #ffcd771a,0 0 100px #ffcc7777;z-index:-3}.ridge{position:absolute;inset:auto 0 0;height:52%;z-index:-2;background:#4b9e89;clip-path:polygon(0 31%,9% 52%,25% 12%,53% 67%,77% 49%,91% 8%,100% 31%,100% 100%,0 100%)}.near{background:#19574e;transform:scaleX(-1);height:40%}.frame{display:block;width:min(84%,1040px);margin:16px auto 0;border-radius:16px 16px 0 0;box-shadow:0 24px 80px #001b1dd0;outline:6px solid #ffffff18}.stage{height:min(42vw,510px);overflow:hidden;padding-top:9px}section{padding-block:80px}h2{font-size:clamp(32px,4vw,54px);line-height:1.16;letter-spacing:-.045em}article{border-top:1px solid #abc8bc;padding:26px 0}article b{color:#147764;font:600 14px Consolas}h3{font-size:23px;margin:14px 0 8px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;margin-top:48px}article p,.note{color:#456760}.show{text-align:center;padding-top:0}.tabs button{padding:8px 20px;border-radius:26px}.tabs [aria-pressed=true]{background:#103531;color:white}.gallery{border-radius:24px;background:linear-gradient(120deg,#addac7,#6eb59f);padding:5%;display:grid;place-items:center}.gallery img{max-width:100%;box-shadow:0 15px 35px #0027224d;border-radius:12px}.settings{background:#162c2b;padding:14px}.note{margin:24px auto 0;max-width:740px}.note a,footer a{text-decoration:underline;text-underline-offset:4px}footer{font-size:14px;border-top:1px solid #abc8bc;padding-block:34px}html[dir=rtl] :is(h1,h2,.tag){letter-spacing:0;line-height:1.5}html[dir=rtl] h1{font-size:clamp(36px,5.6vw,74px)}html[dir=rtl] body{line-height:1.95}
-@media(max-width:700px){nav,section,footer{padding:25px 18px}.intro{padding:36px 20px 8px}.features{grid-template-columns:1fr;gap:0;margin:27px auto}.links{gap:13px}.links a:first-child{display:none}.actions{font-size:15px}.actions a{padding:12px 16px}.stage{height:53vw}.frame{width:92%}.secondary{background:#0b2929bc}.sun{top:58%;left:-4%}.tabs{gap:2px}.tabs button{padding:7px 11px;font-size:15px}section{padding-block:46px}.show{padding-top:0}.brand{font-size:20px}.brand img{width:32px}}
-</style></head>
-<body><header><nav><a class="brand" href="./"><img src="assets/mark.png" alt="">Talvori</a><div class="links"><a href="#views" data-fa="تصاویر">Screenshots</a><a id="guide" href="guide.html" data-fa="راهنما">Guide</a><a href="https://github.com/Talvori/Talvori">GitHub</a><button id="lang">فارسی</button></div></nav>
-<div class="intro"><div class="tag" dir="ltr">TALVORI &nbsp; 1.0.0 &nbsp; / &nbsp; WINDOWS x64</div>
-<h1><span data-fa="هر پوشه،">Every folder</span> <em data-fa="در یک نگاه.">at a glance.</em></h1>
-<p data-fa="حجم پوشه‌ها را ببینید، فایل‌های تکراری را پیدا کنید و دو مسیر را کنار هم مقایسه کنید.">See what takes up space, spot duplicate files and compare two folders side by side.</p>
-<div class="actions"><a class="primary" href="https://github.com/Talvori/Talvori/releases/download/v1.0.0/Talvori-1.0.0-Setup-x64.exe" data-fa="↓ دانلود برای ویندوز">↓ Download for Windows</a><a class="secondary" href="https://github.com/Talvori/Talvori/releases/download/v1.0.0/Talvori-1.0.0-Portable-x64.zip" data-fa="نسخهٔ پرتابل">Portable ZIP</a></div></div>
-<div class="sun"></div><div class="ridge"></div><div class="ridge near"></div><div class="stage"><img id="hero" class="frame" src="assets/light.png" alt="Talvori"></div></header>
-<section><h2 data-fa="از جست‌وجو تا جابه‌جایی">From search to split view</h2>
-<div class="features"><article><b>01 &nbsp; / &nbsp; Ctrl + F</b><h3 data-fa="فایل‌های حجیم را پیدا کنید">Find large files</h3><p data-fa="فایل‌ها را با نوع، پسوند یا حجم فیلتر کنید. با Enter جست‌وجو را به زیرپوشه‌ها گسترش دهید.">Filter by type, extension or size. Try “ext:pdf &gt;5mb” and press Enter to search subfolders.</p></article>
-<article><b>02 &nbsp; / &nbsp; Alt + P</b><h3 data-fa="داخل فایل را ببینید">Peek inside</h3><p data-fa="صفحه‌های PDF را ورق بزنید، صدا پخش کنید یا محتوای ZIP را در پنل جزئیات بخوانید.">Flip through a PDF, play an audio clip or check a ZIP archive from the inspector.</p></article>
-<article><b>03 &nbsp; / &nbsp; F6</b><h3 data-fa="دو پوشه، یک پنجره">Two folders, one window</h3><p data-fa="تفاوت پوشه‌ها را ببینید. فایل‌ها را برای کپی بکشید یا برای انتقال کلید Shift را نگه دارید.">Review folder differences. Drag files across to copy them, or hold Shift to move them.</p></article></div></section>
-<section id="views" class="show"><h2 data-fa="نمای دلخواهتان را انتخاب کنید">Choose your view</h2><div class="tabs"><button data-fa="جزئیات">Details</button><button data-fa="گالری">Gallery</button><button data-fa="تنظیمات">Settings</button></div>
-<div class="gallery"><img id="screen" alt="Talvori" src="assets/light.png"></div>
-<p class="note"><span data-fa="ویندوز ۱۰ یا ۱۱ نسخهٔ ۶۴ بیتی، ‎.NET Framework 4.8 و برای نمایش HTML محیط WebView2 لازم است. بسته‌ها امضای دیجیتال ندارند.">Windows 10 or 11 x64 with .NET Framework 4.8. HTML preview uses WebView2. Packages are unsigned.</span> <a href="https://github.com/Talvori/Talvori/releases/download/v1.0.0/SHA256SUMS.txt" data-fa="بررسی هش فایل‌ها">SHA-256 checksums</a></p></section>
-<footer><span dir="ltr">© 2026 Talvori</span><a href="https://github.com/Talvori/Talvori/releases" data-fa="نسخه‌ها">Releases</a><a href="https://github.com/Talvori/Talvori/issues" data-fa="گزارش مشکل">Report an issue</a></footer>
-<script>
-let fa=false,view=0;const tabs=[...document.querySelectorAll('.tabs button')],shot=document.querySelector('#screen');
-function show(i){view=i;tabs.forEach((b,k)=>b.setAttribute('aria-pressed',k===i));shot.src='assets/'+[fa?'fa':'light','gallery',fa?'settings-fa':'settings'][i]+'.png';shot.alt=tabs[i].textContent;shot.className=i===2&&fa?'settings':''}
-function language(v){fa=v;document.documentElement.lang=v?'fa':'en';document.documentElement.dir=v?'rtl':'ltr';document.querySelectorAll('[data-fa]').forEach(el=>{el.dataset.en??=el.textContent;el.textContent=v?el.dataset.fa:el.dataset.en});document.querySelector('#lang').textContent=v?'English':'فارسی';document.querySelector('#guide').href='guide.html#'+(v?'fa':'en');document.querySelector('#hero').src=v?'assets/fa.png':'assets/light.png';show(view)}
-tabs.forEach((b,i)=>b.onclick=()=>show(i));document.querySelector('#lang').onclick=()=>{language(!fa);history.replaceState(null,'',fa?'?lang=fa':'?lang=en')};language((new URLSearchParams(location.search).get('lang')||navigator.language).startsWith('fa'));
-</script></body></html>
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Talvori · File manager for Windows</title>
+<meta name="description" content="See folder sizes, compare two folders and edit notes or code in one Windows file manager.">
+<link rel="canonical" href="https://talvori.github.io/">
+<link rel="alternate" hreflang="en" href="https://talvori.github.io/">
+<link rel="alternate" hreflang="fa" href="https://talvori.github.io/fa/">
+<link rel="alternate" hreflang="x-default" href="https://talvori.github.io/">
+<meta property="og:title" content="Talvori · File manager for Windows"><meta property="og:description" content="See folder sizes, compare two folders and edit notes or code in one Windows file manager.">
+<meta property="og:url" content="https://talvori.github.io/"><meta property="og:type" content="website">
+<meta property="og:image" content="https://talvori.github.io/assets/cover.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#092c2b">
+<link rel="icon" href="./assets/mark.png">
+<link rel="stylesheet" href="./site.css">
+<script defer src="./site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap">
+<a class="brand" href="#main" dir="ltr"><img src="./assets/mark.png" width="38" height="38" alt="">Talvori</a>
+<a class="wide" href="#features">Explore features</a><a href="./guide.html#en">User guide</a><a class="wide" href="https://github.com/Talvori/Talvori">GitHub</a>
+<a class="lang" lang="fa" href="./fa/">فارسی</a>
+<a class="navdl" href="#download">Download ↓</a></nav></header>
+<main id="main">
+<div class="hero">
+<div class="wrap intro">
+<div><a class="edition" href="https://github.com/Talvori/Talvori/releases/tag/v1.5.0" dir="ltr">Talvori 1.5.0　 /　 Windows x64　↗</a>
+<h1>Where did all that space go?</h1><p>See folder sizes, compare two folders and edit notes or code in one Windows file manager.</p><div class="actions"><a class="primary" href="https://github.com/Talvori/Talvori/releases/download/v1.5.0/Talvori-1.5.0-Setup-x64.exe"><b aria-hidden="true">↓</b> Download for Windows</a><a class="zip" href="https://github.com/Talvori/Talvori/releases/download/v1.5.0/Talvori-1.5.0-Portable-x64.zip">Portable ZIP</a></div><small>Windows 10 or 11 · x64 · .NET Framework 4.8</small></div>
+<figure><a href="./assets/storage.png" class="zoom"><img src="./assets/storage.png" alt="Which folder filled the drive?" fetchpriority=high width="1310" height="820"><span aria-hidden="true">⤢</span></a>
+<figcaption><i></i>Folder sizes and space breakdown</figcaption></figure>
+</div></div>
+<section id="features" class="wrap">
+<div class="lead"><div><div class="eyebrow">FILE EXPLORER</div><h2>From the first click to the final copy</h2></div>
+<p>Pick a view to explore it. Open any screenshot at full size.</p></div>
+<div class="choices" hidden></div>
+<article class="scene" id="home" data-label="Home"><a href="./assets/home.png" class="zoom"><img src="./assets/home.png" alt="Start with the folders you actually use" loading=lazy width="1310" height="820"><span aria-hidden="true">⤢</span></a><div><kbd>Alt + Home</kbd><h3>Start with the folders you actually use</h3><p>Check free space across local drives, reopen frequent folders and pin files or folders. Home loads without scanning your whole profile.</p></div></article>
+<article class="scene" id="dual" data-label="Split view"><a href="./assets/dual.png" class="zoom"><img src="./assets/dual.png" alt="Keep the destination in sight" loading=lazy width="1310" height="820"><span aria-hidden="true">⤢</span></a><div><kbd>F6</kbd><h3>Keep the destination in sight</h3><p>Open two folders side by side. Compare sizes and dates or check file contents before moving a project. Pause, resume or cancel a transfer.</p></div></article>
+<article class="scene" id="tiles" data-label="Gallery"><a href="./assets/tiles.png" class="zoom"><img src="./assets/tiles.png" alt="Switch from details to thumbnails" loading=lazy width="1310" height="820"><span aria-hidden="true">⤢</span></a><div><kbd>Ctrl + G</kbd><h3>Switch from details to thumbnails</h3><p>Browse up to 1,200 items as tiles. Preview images, PDFs and documents before opening them. Filter a larger folder first.</p></div></article>
+<article class="scene" id="player" data-label="Audio"><a href="./assets/player.png" class="zoom"><img src="./assets/player.png" alt="Find a moment in a recording" loading=lazy width="1310" height="820"><span aria-hidden="true">⤢</span></a><div><kbd>Alt + P</kbd><h3>Find a moment in a recording</h3><p>Select an audio file to see its duration. Seek, repeat or adjust playback speed in the inspector. Playback uses Windows media codecs.</p></div></article>
+<article class="scene" id="storage" data-label="Storage"><a href="./assets/storage.png" class="zoom"><img src="./assets/storage.png" alt="Which folder filled the drive?" loading=lazy width="1310" height="820"><span aria-hidden="true">⤢</span></a><div><kbd>F5</kbd><h3>Which folder filled the drive?</h3><p>Sort by Size to bring large folders to the top. The inspector groups files by type and lists the biggest items. A ≥ sign marks a partial total.</p></div></article>
+</section>
+<div class="night"><section id="studio" class="wrap"><div class="eyebrow">TALVORI STUDIO</div>
+<h2>Open a note. Stay with your project.</h2>
+<p>Text files up to 2 MiB. Save with Ctrl + S, replace with Ctrl + H and toggle focus mode with F11.</p>
+<div class="studio"><article id="markdown"><a href="./assets/markdown.png" class="zoom"><img src="./assets/markdown.png" alt="Write on one side, read on the other" loading=lazy width="960" height="680"><span aria-hidden="true">⤢</span></a><div><kbd>Markdown</kbd><h3>Write on one side, read on the other</h3><p>Edit a Markdown note in Talvori Studio. Watch headings, lists and quotes take shape as you type. Switch text direction for Persian and English.</p></div></article>
+<article id="code"><a href="./assets/code.png" class="zoom"><img src="./assets/code.png" alt="Make a quick fix in Studio" loading=lazy width="960" height="680"><span aria-hidden="true">⤢</span></a><div><kbd>Code</kbd><h3>Make a quick fix in Studio</h3><p>Jump to a line, highlight syntax and replace matches across the file. Pick Studio or your default app the first time you open code. Change it later in Settings under Preview.</p></div></article>
+<article id="notebook"><a href="./assets/notebook.png" class="zoom"><img src="./assets/notebook.png" alt="Look inside a Jupyter notebook" loading=lazy width="960" height="680"><span aria-hidden="true">⤢</span></a><div><kbd>Notebooks</kbd><h3>Look inside a Jupyter notebook</h3><p>Edit the JSON of an .ipynb file with a preview of Markdown and code cells beside it. Studio does not run cells or render their outputs.</p></div></article>
+</div></section></div>
+<section id="search" class="wrap tips"><div><div class="eyebrow">SEARCH & SHORTCUTS</div><h2>Jump straight to a file</h2>
+<h3>Find duplicates</h3><p>Under More tools, find nonempty files with the same size and SHA-256. Double-click a match to reveal it. Review copies before deleting.</p><a href="./guide.html#en">User guide ↗</a></div><dl><div><dt><kbd dir="ltr">Ctrl + F</kbd></dt><dd>Filter this folder. Press Enter to include subfolders. From Home, search starts in the user profile.</dd></div>
+<div><dt><kbd dir="ltr">ext:pdf &gt;5mb -draft</kbd></dt><dd>Find PDFs over 5 MiB and skip names containing draft.</dd></div>
+<div><dt><kbd dir="ltr">S · S · S</kbd></dt><dd>Repeat a letter to cycle through matching names. Type a prefix quickly for a closer match.</dd></div>
+<div><dt><kbd dir="ltr">Ctrl + Shift + T</kbd></dt><dd>Reopen a closed folder tab.</dd></div>
+<div><dt><kbd dir="ltr">Ctrl + L</kbd></dt><dd>Enter a path or launch cmd, powershell or code . in the current folder.</dd></div>
+<div><dt><kbd dir="ltr">Ctrl + Shift + C</kbd></dt><dd>Copy selected paths.</dd></div>
+</dl></section>
+<section id="download" class="wrap"><div class="box"><div class="eyebrow">TALVORI 1.5.0</div><h2>Download for Windows</h2><p>Windows 10 or 11 · x64 · .NET Framework 4.8</p><div class="actions"><a class="primary" href="https://github.com/Talvori/Talvori/releases/download/v1.5.0/Talvori-1.5.0-Setup-x64.exe"><b aria-hidden="true">↓</b> Download for Windows</a><a class="zip" href="https://github.com/Talvori/Talvori/releases/download/v1.5.0/Talvori-1.5.0-Portable-x64.zip">Portable ZIP</a></div>
+<p>Run the per-user installer or extract the entire ZIP and open Talvori.exe. Both packages are unsigned. Compare the SHA-256 of your download with the published checksums. HTML previews require the Edge WebView2 Runtime.</p><a href="https://github.com/Talvori/Talvori/releases/download/v1.5.0/SHA256SUMS.txt">SHA-256</a>　<a href="https://github.com/Talvori/Talvori/releases/tag/v1.5.0">Release notes ↗</a>
+<details><summary>Where are my preferences and pins?</summary><p>Settings, pins and up to 60 folder paths with visit counts are stored locally in %LOCALAPPDATA%\OrbitExplorer. Clear folder history from Home. Studio edits text files up to 2 MiB.</p></details></div></section>
+</main>
+<footer class="wrap"><b>© Talvori</b><a href="https://github.com/Talvori/Talvori">GitHub</a><a href="https://github.com/Talvori/Talvori/issues">Support</a><a class="lang" href="./fa/">فارسی</a></footer>
+<dialog aria-label="Screenshot"><form method="dialog"><button aria-label="Close">×</button></form><img alt=""></dialog>
+</body></html>
